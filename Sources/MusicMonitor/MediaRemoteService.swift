@@ -111,6 +111,8 @@ class MediaRemoteService: ObservableObject {
         let possiblePaths = [
             // 当前工作目录下的 Sources/MusicMonitor/
             currentWorkingDir + "/Sources/MusicMonitor/mediaremote-adapter.pl",
+            // 当前工作目录下的 mediaremote-adapter/bin/
+            currentWorkingDir + "/mediaremote-adapter/bin/mediaremote-adapter.pl",
             // 当前工作目录
             currentWorkingDir + "/mediaremote-adapter.pl",
             // 相对路径
@@ -151,11 +153,13 @@ class MediaRemoteService: ObservableObject {
         let possiblePaths = [
             // 应用包内的 Frameworks 目录
             Bundle.main.bundlePath + "/Frameworks/MediaRemoteAdapter.framework",
+            // 当前目录下的 mediaremote-adapter 构建目录
+            currentWorkingDir + "/mediaremote-adapter/build/MediaRemoteAdapter.framework",
             // 相对目录 - mediaremote-adapter 构建目录
             Bundle.main.bundlePath + "/../mediaremote-adapter/build/MediaRemoteAdapter.framework",
-            // 当前目录下的 mediaremote-adapter 构建目录
-            currentWorkingDir + "/../mediaremote-adapter/build/MediaRemoteAdapter.framework",
             // 上级目录下的 mediaremote-adapter 构建目录
+            currentWorkingDir + "/../mediaremote-adapter/build/MediaRemoteAdapter.framework",
+            // 上上级目录下的 mediaremote-adapter 构建目录
             currentWorkingDir + "/../../mediaremote-adapter/build/MediaRemoteAdapter.framework",
             // 当前目录
             currentWorkingDir + "/MediaRemoteAdapter.framework",

@@ -12,7 +12,7 @@ fi
 
 # 构建 MediaRemote Adapter
 echo "📦 Building MediaRemote Adapter..."
-cd ../mediaremote-adapter
+cd ./mediaremote-adapter
 if [ ! -d "build" ]; then
     mkdir build
 fi

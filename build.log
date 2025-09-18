@@ -1,0 +1,185 @@
+Fetching https://github.com/apple/swift-argument-parser.git from cache
+Fetched https://github.com/apple/swift-argument-parser.git from cache (1.45s)
+Computing version for https://github.com/apple/swift-argument-parser.git
+Computed https://github.com/apple/swift-argument-parser.git at 1.6.1 (2.06s)
+Creating working copy for https://github.com/apple/swift-argument-parser.git
+Working copy of https://github.com/apple/swift-argument-parser.git resolved at 1.6.1
+warning: 'musicmonitor': Source files for target MusicMonitorTests should be located under 'Tests/MusicMonitorTests', 'Tests', or a custom sources path can be set with the 'path' property in Package.swift
+warning: 'musicmonitor': found 1 file(s) which are unhandled; explicitly declare them as resources or exclude from the target
+    /Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/mediaremote-adapter.pl
+[1/1] Compiling plugin GenerateManual
+[2/2] Compiling plugin GenerateDoccReference
+Building for debugging...
+[2/10] Write sources
+[5/10] Write MusicMonitor-entitlement.plist
+[6/10] Write swift-version--58304C5D6DBC2206.txt
+[8/12] Compiling ArgumentParserToolInfo ToolInfo.swift
+[9/12] Emitting module ArgumentParserToolInfo
+[10/58] Compiling ArgumentParser Flag.swift
+[11/58] Compiling ArgumentParser NameSpecification.swift
+[12/58] Compiling ArgumentParser Option.swift
+[13/58] Compiling ArgumentParser OptionGroup.swift
+[14/58] Compiling ArgumentParser AsyncParsableCommand.swift
+[15/62] Compiling ArgumentParser NonsenseFlagsValidator.swift
+[16/62] Compiling ArgumentParser ParsableArgumentsValidation.swift
+[17/62] Compiling ArgumentParser PositionalArgumentsValidator.swift
+[18/62] Compiling ArgumentParser UniqueNamesValidator.swift
+[19/62] Emitting module ArgumentParser
+[20/62] Compiling ArgumentParser ParsableCommand.swift
+[21/62] Compiling ArgumentParser ArgumentDecoder.swift
+[22/62] Compiling ArgumentParser ArgumentDefinition.swift
+[23/62] Compiling ArgumentParser ArgumentSet.swift
+[24/62] Compiling ArgumentParser CommandParser.swift
+[25/62] Compiling ArgumentParser BashCompletionsGenerator.swift
+[26/62] Compiling ArgumentParser CompletionsGenerator.swift
+[27/62] Compiling ArgumentParser FishCompletionsGenerator.swift
+[28/62] Compiling ArgumentParser ZshCompletionsGenerator.swift
+[29/62] Compiling ArgumentParser Argument.swift
+[30/62] Compiling ArgumentParser CommandConfiguration.swift
+[31/62] Compiling ArgumentParser CommandGroup.swift
+[32/62] Compiling ArgumentParser EnumerableFlag.swift
+[33/62] Compiling ArgumentParser ExpressibleByArgument.swift
+[34/62] Compiling ArgumentParser ParsableArguments.swift
+[35/62] Compiling ArgumentParser InputKey.swift
+[36/62] Compiling ArgumentParser InputOrigin.swift
+[37/62] Compiling ArgumentParser Name.swift
+[38/62] Compiling ArgumentParser Parsed.swift
+[39/62] Compiling ArgumentParser ParsedValues.swift
+[40/62] Compiling ArgumentParser ArgumentDiscussion.swift
+[41/62] Compiling ArgumentParser ArgumentHelp.swift
+[42/62] Compiling ArgumentParser ArgumentVisibility.swift
+[43/62] Compiling ArgumentParser CompletionKind.swift
+[44/62] Compiling ArgumentParser Errors.swift
+[45/62] Compiling ArgumentParser SequenceExtensions.swift
+[46/62] Compiling ArgumentParser StringExtensions.swift
+[47/62] Compiling ArgumentParser SwiftExtensions.swift
+[48/62] Compiling ArgumentParser Tree.swift
+[49/62] Compiling ArgumentParser CodingKeyValidator.swift
+[50/62] Compiling ArgumentParser ParserError.swift
+[51/62] Compiling ArgumentParser SplitArguments.swift
+[52/62] Compiling ArgumentParser DumpHelpGenerator.swift
+[53/62] Compiling ArgumentParser HelpCommand.swift
+[54/62] Compiling ArgumentParser HelpGenerator.swift
+[55/62] Compiling ArgumentParser MessageInfo.swift
+[56/62] Compiling ArgumentParser UsageGenerator.swift
+[57/62] Compiling ArgumentParser CollectionExtensions.swift
+[58/62] Compiling ArgumentParser Mutex.swift
+[59/62] Compiling ArgumentParser Platform.swift
+[60/70] Compiling MusicMonitor MusicMonitorCLI.swift
+/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/MusicMonitorCLI.swift:177:21: warning: no calls to throwing functions occur within 'try' expression
+175 |             Task {
+176 |                 do {
+177 |                     try await viewModel.clearFeishuSignature()
+    |                     `- warning: no calls to throwing functions occur within 'try' expression
+178 |                     signatureCleared = true
+179 |                     print("✅ 飞书签名清空成功")
+
+/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/MusicMonitorCLI.swift:180:19: warning: 'catch' block is unreachable because no errors are thrown in 'do' block
+178 |                     signatureCleared = true
+179 |                     print("✅ 飞书签名清空成功")
+180 |                 } catch {
+    |                   `- warning: 'catch' block is unreachable because no errors are thrown in 'do' block
+181 |                     print("❌ 清空飞书签名失败: \(error)")
+182 |                     signatureCleared = false
+[61/70] Compiling MusicMonitor MusicMonitor.swift
+/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/MusicMonitor.swift:100:21: warning: no calls to throwing functions occur within 'try' expression
+ 98 |             _ = Task {
+ 99 |                 do {
+100 |                     try await viewModel.clearFeishuSignature()
+    |                     `- warning: no calls to throwing functions occur within 'try' expression
+101 |                     print("✅ 飞书签名已清空")
+102 |                 } catch {
+
+/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/MusicMonitor.swift:102:19: warning: 'catch' block is unreachable because no errors are thrown in 'do' block
+100 |                     try await viewModel.clearFeishuSignature()
+101 |                     print("✅ 飞书签名已清空")
+102 |                 } catch {
+    |                   `- warning: 'catch' block is unreachable because no errors are thrown in 'do' block
+103 |                     print("❌ 清空飞书签名失败: \(error)")
+104 |                 }
+[62/70] Compiling MusicMonitor Models.swift
+[63/70] Compiling MusicMonitor MusicMonitorViewModel.swift
+[64/70] Compiling MusicMonitor MediaRemoteService.swift
+[65/70] Compiling MusicMonitor ContentView.swift
+[66/70] Emitting module MusicMonitor
+[67/70] Compiling MusicMonitor FeishuService.swift
+/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/FeishuService.swift:53:25: warning: capture of 'self' with non-Sendable type 'FeishuService' in a '@Sendable' closure [#SendableClosureCaptures]
+  2 | import Combine
+  3 | 
+  4 | class FeishuService: ObservableObject {
+    |       `- note: class 'FeishuService' does not conform to the 'Sendable' protocol
+  5 |     @Published var isAuthenticated = false
+  6 |     @Published var lastSyncError: String?
+    :
+ 51 |                     // 成功
+ 52 |                     DispatchQueue.main.async {
+ 53 |                         self.lastSyncError = nil
+    |                         `- warning: capture of 'self' with non-Sendable type 'FeishuService' in a '@Sendable' closure [#SendableClosureCaptures]
+ 54 |                     }
+ 55 |                 case 429:
+
+/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/FeishuService.swift:75:17: warning: capture of 'self' with non-Sendable type 'FeishuService' in a '@Sendable' closure [#SendableClosureCaptures]
+  2 | import Combine
+  3 | 
+  4 | class FeishuService: ObservableObject {
+    |       `- note: class 'FeishuService' does not conform to the 'Sendable' protocol
+  5 |     @Published var isAuthenticated = false
+  6 |     @Published var lastSyncError: String?
+    :
+ 73 |         } catch {
+ 74 |             DispatchQueue.main.async {
+ 75 |                 self.lastSyncError = error.localizedDescription
+    |                 `- warning: capture of 'self' with non-Sendable type 'FeishuService' in a '@Sendable' closure [#SendableClosureCaptures]
+ 76 |             }
+ 77 |             throw error
+
+/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/FeishuService.swift:124:13: warning: capture of 'self' with non-Sendable type 'FeishuService' in a '@Sendable' closure [#SendableClosureCaptures]
+  2 | import Combine
+  3 | 
+  4 | class FeishuService: ObservableObject {
+    |       `- note: class 'FeishuService' does not conform to the 'Sendable' protocol
+  5 |     @Published var isAuthenticated = false
+  6 |     @Published var lastSyncError: String?
+    :
+122 |         // 如果有 session 值，认为认证有效
+123 |         DispatchQueue.main.async {
+124 |             self.lastSyncError = nil
+    |             `- warning: capture of 'self' with non-Sendable type 'FeishuService' in a '@Sendable' closure [#SendableClosureCaptures]
+125 |         }
+126 |     }
+
+/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/FeishuService.swift:161:25: warning: capture of 'self' with non-Sendable type 'FeishuService' in a '@Sendable' closure [#SendableClosureCaptures]
+  2 | import Combine
+  3 | 
+  4 | class FeishuService: ObservableObject {
+    |       `- note: class 'FeishuService' does not conform to the 'Sendable' protocol
+  5 |     @Published var isAuthenticated = false
+  6 |     @Published var lastSyncError: String?
+    :
+159 |                     print("✅ 飞书签名已清空")
+160 |                     DispatchQueue.main.async {
+161 |                         self.lastSyncError = nil
+    |                         `- warning: capture of 'self' with non-Sendable type 'FeishuService' in a '@Sendable' closure [#SendableClosureCaptures]
+162 |                     }
+163 |                 case 429:
+
+/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/FeishuService.swift:187:17: warning: capture of 'self' with non-Sendable type 'FeishuService' in a '@Sendable' closure [#SendableClosureCaptures]
+  2 | import Combine
+  3 | 
+  4 | class FeishuService: ObservableObject {
+    |       `- note: class 'FeishuService' does not conform to the 'Sendable' protocol
+  5 |     @Published var isAuthenticated = false
+  6 |     @Published var lastSyncError: String?
+    :
+185 |             print("❌ 清空飞书签名时发生错误: \(error.localizedDescription)")
+186 |             DispatchQueue.main.async {
+187 |                 self.lastSyncError = error.localizedDescription
+    |                 `- warning: capture of 'self' with non-Sendable type 'FeishuService' in a '@Sendable' closure [#SendableClosureCaptures]
+188 |             }
+189 |             throw error
+
+[#SendableClosureCaptures]: <https://docs.swift.org/compiler/documentation/diagnostics/sendable-closure-captures>
+[67/70] Write Objects.LinkFileList
+[68/70] Linking MusicMonitor
+[69/70] Applying MusicMonitor
+Build complete! (17.29s)

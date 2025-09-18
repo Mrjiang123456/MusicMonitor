@@ -1,0 +1,54 @@
+{
+  "": {
+    "swift-dependencies": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/master.swiftdeps"
+  },
+  "/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/ContentView.swift": {
+    "dependencies": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/ContentView.d",
+    "object": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/ContentView.swift.o",
+    "swiftmodule": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/ContentView.dia"
+  },
+  "/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/FeishuService.swift": {
+    "dependencies": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/FeishuService.d",
+    "object": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/FeishuService.swift.o",
+    "swiftmodule": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/FeishuService~partial.swiftmodule",
+    "swift-dependencies": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/FeishuService.swiftdeps",
+    "diagnostics": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/FeishuService.dia"
+  },
+  "/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/MediaRemoteService.swift": {
+    "dependencies": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MediaRemoteService.d",
+    "object": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MediaRemoteService.swift.o",
+    "swiftmodule": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MediaRemoteService~partial.swiftmodule",
+    "swift-dependencies": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MediaRemoteService.swiftdeps",
+    "diagnostics": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MediaRemoteService.dia"
+  },
+  "/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/Models.swift": {
+    "dependencies": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/Models.d",
+    "object": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/Models.swift.o",
+    "swiftmodule": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/Models~partial.swiftmodule",
+    "swift-dependencies": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/Models.swiftdeps",
+    "diagnostics": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/Models.dia"
+  },
+  "/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/MusicMonitor.swift": {
+    "dependencies": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MusicMonitor.d",
+    "object": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MusicMonitor.swift.o",
+    "swiftmodule": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MusicMonitor~partial.swiftmodule",
+    "swift-dependencies": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MusicMonitor.swiftdeps",
+    "diagnostics": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MusicMonitor.dia"
+  },
+  "/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/MusicMonitorCLI.swift": {
+    "dependencies": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MusicMonitorCLI.d",
+    "object": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MusicMonitorCLI.swift.o",
+    "swiftmodule": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MusicMonitorCLI~partial.swiftmodule",
+    "swift-dependencies": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MusicMonitorCLI.swiftdeps",
+    "diagnostics": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MusicMonitorCLI.dia"
+  },
+  "/Users/bytedance/music_live/MusicMonitor/Sources/MusicMonitor/MusicMonitorViewModel.swift": {
+    "dependencies": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MusicMonitorViewModel.d",
+    "object": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MusicMonitorViewModel.swift.o",
+    "swiftmodule": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MusicMonitorViewModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MusicMonitorViewModel.swiftdeps",
+    "diagnostics": "/Users/bytedance/music_live/MusicMonitor/.build/arm64-apple-macosx/debug/MusicMonitor.build/MusicMonitorViewModel.dia"
+  }
+}

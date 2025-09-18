@@ -76,7 +76,7 @@ brew install cmake
 #### 2. 构建 MediaRemote Adapter
 
 ```bash
-cd /Users/bytedance/music_live/mediaremote-adapter
+cd /Users/bytedance/music_live/MusicMonitor/mediaremote-adapter
 mkdir -p build && cd build
 cmake ..
 cmake --build .
